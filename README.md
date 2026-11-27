@@ -44,7 +44,6 @@
 
 ## To do
 - Jenkins
-- Container Orchestration Tools
 - ArgoCD
 - Terraform
 - Ansible
