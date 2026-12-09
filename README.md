@@ -19,6 +19,10 @@
 - Dynamic Programming
 - GoF Design Patterns
 - Linux Bash
+- GitHub Actions
+- GitLab Actions
+- Containerization (Docker)
+- Container Orchestration (k8s)
 
 <div>
   <h2>Tools/Frameworks</h2>
