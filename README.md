@@ -20,7 +20,7 @@
 - GoF Design Patterns
 - Linux Bash
 - GitHub Actions
-- GitLab Actions
+- GitLab CI
 - Containerization (Docker)
 - Container Orchestration (k8s)
 
